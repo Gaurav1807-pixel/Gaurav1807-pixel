@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Gaurav Kumar
 
-<!--
-**Gaurav1807-pixel/Gaurav1807-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Parul University (graduating 2028) and full-stack developer.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Qwikzo**, a grocery quick-commerce app. I lead a team of four.
+
+- 27-table PostgreSQL schema and 75+ REST endpoints for four user roles
+- Checkout that prevents overselling and duplicate orders
+- Razorpay payments, SMS OTP login, JWT and role-based access
+- API deployed on AWS Lightsail with Nginx and HTTPS
+
+Status: in closed testing on Google Play. The code is private because it runs a live business. I'm happy to walk through it in an interview.
+
+## Tech
+
+- **Languages:** Java, C, JavaScript, SQL, Python (basic)
+- **Backend:** Node.js, Express, PostgreSQL
+- **Mobile:** React Native, Expo
+- **Tools:** Git, AWS Lightsail, Nginx
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/gaurav-kumar-668a28342/) | [LeetCode](https://leetcode.com/u/Gaurav1321/) | kumargaurav18070@gmail.com
